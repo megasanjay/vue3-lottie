@@ -8,9 +8,3 @@
     />
   </ClientOnly>
 </template>
-
-<style scoped>
-.lottie-animation-container {
-  margin: 0 auto;
-}
-</style>
