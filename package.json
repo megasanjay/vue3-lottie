@@ -3,5 +3,8 @@
   "private": "true",
   "scripts": {
     "build": "pnpm --filter vue3-lottie build"
+  },
+  "dependencies": {
+    "prettier": "3.10.1"
   }
 }

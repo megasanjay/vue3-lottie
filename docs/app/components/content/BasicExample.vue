@@ -1,6 +1,10 @@
 <template>
   <ClientOnly>
-    <Vue3Lottie :animation-data="SkullJSON" :height="200" :width="200" />
+    <Vue3Lottie
+      :animation-data="SkullJSON"
+      :height="200"
+      :width="200"
+    />
   </ClientOnly>
 </template>
 
