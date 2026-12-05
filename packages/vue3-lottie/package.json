@@ -65,7 +65,7 @@
     "@vitejs/plugin-vue": "6.0.10",
     "@vue/compiler-sfc": "3.5.44",
     "typescript": "6.0.3",
-    "vite": "8.3.5",
+    "vite": "6.4.5",
     "vite-plugin-css-injected-by-js": "5.0.3",
     "vite-plugin-dts": "5.1.2",
     "vite-plugin-vue-type-imports": "0.2.5",
